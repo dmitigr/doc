@@ -1,3 +1,5 @@
-# Programming styles
+# Generic documentation for projects
 
-- [The C++ programming style](cpp.md)
+## Programming styles
+
+- [The C++ programming style](style/cpp.md)
