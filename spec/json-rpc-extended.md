@@ -1,4 +1,4 @@
-# RPC API
+# JSON-RPC extended
 
 ## Introduction
 
